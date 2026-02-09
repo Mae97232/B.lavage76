@@ -606,3 +606,80 @@ textarea{ min-height: 120px; resize: vertical; }
 
   .footer-inner{ grid-template-columns: 1fr; }
 }
+/* =========================================================
+   RESPONSIVE BOOST (smartphone + tablette)
+   Ajoute ce bloc à la FIN du fichier
+   ========================================================= */
+
+/* Empêche les débordements horizontaux */
+body { overflow-x: hidden; }
+
+/* Tablettes */
+@media (max-width: 1024px){
+  .container{ width: min(var(--container), calc(100% - 32px)); }
+
+  .header-inner{ padding: 14px 0; }
+  .nav a{ padding: 10px 9px; }
+
+  .hero{ padding: 72px 0 44px; }
+  .hero-inner{ grid-template-columns: 1fr; }
+  .hero-media img{ height: 360px; }
+
+  .grid-3{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-inner{ grid-template-columns: 1fr 1fr; }
+}
+
+/* Smartphones */
+@media (max-width: 700px){
+  .container{ width: min(var(--container), calc(100% - 24px)); }
+
+  .topbar-inner{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  /* Menu burger visible */
+  .nav-toggle{ display: inline-flex; }
+
+  /* Menu en dropdown */
+  .nav{
+    display: none;
+    width: 100%;
+    padding-top: 10px;
+  }
+
+  body.nav-open .nav{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .header-inner{ flex-wrap: wrap; }
+
+  /* On enlève la mise en forme "btn" du lien Contact dans le menu mobile
+     pour éviter qu'il prenne toute la place (optionnel) */
+  .nav a.btn{ justify-content: flex-start; }
+
+  /* Hero */
+  .hero{ padding: 58px 0 34px; }
+  .hero-actions{ gap: 10px; }
+  .hero-media img{ height: 260px; }
+
+  /* Grilles */
+  .grid-2, .grid-3{ grid-template-columns: 1fr; }
+
+  /* Images */
+  .before-after img{ height: 260px; }
+  .gallery img{ height: 210px; }
+
+  /* Footer */
+  .footer-inner{ grid-template-columns: 1fr; }
+}
+
+/* Très petits écrans */
+@media (max-width: 380px){
+  .btn{ width: 100%; }
+  .hero-actions{ flex-direction: column; }
+  .logo-text{ font-size: 1.35rem; }
+}

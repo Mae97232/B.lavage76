@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>À propos – loca-auto76</title>
+  <meta name="description" content="Découvrez loca-auto76 au Havre : service de lavage auto intérieur/extérieur et prestations complémentaires." />
+  <link rel="stylesheet" href="design/style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Le Havre & alentours — Avec ou sans rendez-vous</span>
+      <a class="topbar-link" href="tel:+33699488118">📞 06 99 48 81 18</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-text">loca-auto76</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="galerie.html">Avant / Après</a>
+        <a href="a-propos.html" class="active">À propos</a>
+        <a href="contact.html" class="btn btn-primary">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>À propos</h1>
+        <p>Chez <strong>loca-auto76</strong>, on mise sur un résultat propre, efficace et soigné — pour particuliers et professionnels.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2">
+
+          <div class="card">
+            <h2>Notre approche</h2>
+            <p class="muted">
+              Un véhicule propre, c’est un véhicule valorisé. Nous travaillons avec une méthode simple :
+              nettoyage précis, finitions propres et options adaptées à l’état du véhicule.
+            </p>
+            <ul class="list">
+              <li>Travail soigné</li>
+              <li>Packs clairs et efficaces</li>
+              <li>Options selon le besoin (poils, moquettes, moteur, optiques, lustrage)</li>
+            </ul>
+            <a class="btn btn-outline" href="tarifs.html">Voir les tarifs</a>
+          </div>
+
+          <div class="card">
+            <h2>Pour qui ?</h2>
+            <p class="muted">
+              Entretien régulier, remise en état, préparation avant vente, véhicule de société…
+              On s’adapte au niveau de saleté et au temps disponible.
+            </p>
+            <ul class="list">
+              <li>Particuliers</li>
+              <li>Professionnels</li>
+              <li>Véhicules du quotidien</li>
+            </ul>
+            <a class="btn btn-primary" href="contact.html">Nous contacter</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div>
+          <h2>Un devis rapide ?</h2>
+          <p>Appelez-nous : <strong>06 99 48 81 18</strong></p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="tel:+33699488118">Appeler</a>
+          <a class="btn btn-outline" href="contact.html">Formulaire</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-logo"><strong>loca-auto76</strong></p>
+        <p class="muted">Lavage intérieur / extérieur • Pressing sièges • Options premium</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="galerie.html">Avant / Après</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </div>
+
+      <div>
+        <p><strong>Téléphone :</strong> <a href="tel:+33699488118">06 99 48 81 18</a></p>
+        <p><strong>Adresse :</strong> 15, Boulevard Jules Durand, 76600 Le Havre</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="muted">© <span id="year"></span> loca-auto76 — Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const btn = document.querySelector(".nav-toggle");
+    btn?.addEventListener("click", () => document.body.classList.toggle("nav-open"));
+  </script>
+</body>
+</html>

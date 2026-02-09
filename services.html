@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services – loca-auto76</title>
+  <meta name="description" content="Services loca-auto76 au Havre : lavage extérieur, nettoyage intérieur, pressing sièges, options premium." />
+  <link rel="stylesheet" href="design/style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Le Havre & alentours — Avec ou sans rendez-vous</span>
+      <a class="topbar-link" href="tel:+33699488118">📞 06 99 48 81 18</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"></span><span class="logo-text">loca-auto76</span></a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="galerie.html">Avant / Après</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html" class="btn btn-primary">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Services</h1>
+        <p>Des prestations efficaces et propres, avec options selon l’état du véhicule.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2">
+          <article class="card" id="exterieur">
+            <h2>Lavage extérieur</h2>
+            <ul class="list">
+              <li>Pré-lavage manuel</li>
+              <li>Dégraissage carrosserie</li>
+              <li>Nettoyage jantes</li>
+              <li>Séchage du véhicule</li>
+            </ul>
+            <a href="tarifs.html#pack-r" class="btn btn-outline">Voir Pack R (25€)</a>
+          </article>
+
+          <article class="card" id="interieur">
+            <h2>Nettoyage intérieur</h2>
+            <ul class="list">
+              <li>Nettoyage habitacle</li>
+              <li>Dépoussiérage</li>
+              <li>Aspiration sièges</li>
+              <li>Nettoyage coffre</li>
+            </ul>
+            <a href="tarifs.html#pack-s" class="btn btn-outline">Voir Pack S (35€)</a>
+          </article>
+
+          <article class="card" id="pressing">
+            <h2>Pressing sièges</h2>
+            <ul class="list">
+              <li>Tissus / cuir / alcantara</li>
+              <li>Résultat plus propre, plus net</li>
+            </ul>
+            <a href="tarifs.html#pack-3" class="btn btn-outline">Voir Pack 3 (40€)</a>
+          </article>
+
+          <article class="card" id="options">
+            <h2>Options</h2>
+            <ul class="list">
+              <li>Lustrage : <strong>280€</strong></li>
+              <li>Poils de chien : <strong>+25€</strong></li>
+              <li>Pressing moquettes : <strong>+20€</strong></li>
+              <li>Compartiment moteur : <strong>+40€</strong></li>
+              <li>Rénovation optique : <strong>30€</strong> / <strong>50€</strong></li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Demander un devis</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-logo"><strong>loca-auto76</strong></p>
+        <p class="muted">Le Havre — lavage intérieur/extérieur</p>
+      </div>
+      <div class="footer-links">
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="galerie.html">Avant / Après</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </ul>
+      </div>
+      <div>
+        <p><strong>Téléphone :</strong> <a href="tel:+33699488118">06 99 48 81 18</a></p>
+        <p><strong>Adresse :</strong> 15, Boulevard Jules Durand, 76600 Le Havre</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="muted">© <span id="year"></span> loca-auto76 — Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const btn = document.querySelector(".nav-toggle");
+    btn?.addEventListener("click", () => document.body.classList.toggle("nav-open"));
+  </script>
+</body>
+</html>

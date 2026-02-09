@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentions légales – loca-auto76</title>
+  <meta name="description" content="Mentions légales du site loca-auto76." />
+  <link rel="stylesheet" href="design/style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Le Havre & alentours — Avec ou sans rendez-vous</span>
+      <a class="topbar-link" href="tel:+33699488118">📞 06 99 48 81 18</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-text">loca-auto76</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="galerie.html">Avant / Après</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html" class="btn btn-primary">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Mentions légales</h1>
+        <p>Informations légales relatives au site loca-auto76.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <h2>Éditeur du site</h2>
+          <p><strong>loca-auto76</strong></p>
+          <p><strong>Adresse :</strong> 15, Boulevard Jules Durand, 76600 Le Havre</p>
+          <p><strong>Téléphone :</strong> <a href="tel:+33699488118">06 99 48 81 18</a></p>
+          <p class="muted small">
+            (Complète ici avec SIRET, forme juridique, email pro si tu l’as.)
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h2>Hébergement</h2>
+          <p class="muted">
+            Indique ici le nom de l’hébergeur, l’adresse et le contact.
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h2>Propriété intellectuelle</h2>
+          <p class="muted">
+            L’ensemble des contenus (textes, images, logos) est protégé. Toute reproduction sans autorisation est interdite.
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h2>Données personnelles</h2>
+          <p class="muted">
+            Les données envoyées via le formulaire sont utilisées uniquement pour répondre à votre demande.
+            Vous pouvez demander la suppression de vos données en nous contactant.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-logo"><strong>loca-auto76</strong></p>
+        <p class="muted">Lavage intérieur / extérieur • Pressing sièges • Options premium</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="galerie.html">Avant / Après</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </div>
+
+      <div>
+        <p><strong>Téléphone :</strong> <a href="tel:+33699488118">06 99 48 81 18</a></p>
+        <p><strong>Adresse :</strong> 15, Boulevard Jules Durand, 76600 Le Havre</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="muted">© <span id="year"></span> loca-auto76 — Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const btn = document.querySelector(".nav-toggle");
+    btn?.addEventListener("click", () => document.body.classList.toggle("nav-open"));
+  </script>
+</body>
+</html>

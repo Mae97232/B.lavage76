@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avant / Après – loca-auto76</title>
+  <meta name="description" content="Galerie avant/après loca-auto76 : résultats lavage intérieur/extérieur, pressing et finitions." />
+  <link rel="stylesheet" href="design/style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Le Havre & alentours — Avec ou sans rendez-vous</span>
+      <a class="topbar-link" href="tel:+33699488118">📞 06 99 48 81 18</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-text">loca-auto76</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="galerie.html" class="active">Avant / Après</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html" class="btn btn-primary">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Avant / Après</h1>
+        <p>Ajoute ici les photos réelles du client (c’est ce qui vend le plus).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Résultats</h2>
+          <p>Remplace les images par tes fichiers : assets/img/avantX.jpg et assets/img/apresX.jpg</p>
+        </div>
+
+        <div class="grid grid-3">
+          <figure class="gallery card">
+            <img src="assets/img/avant1.jpg" alt="Avant nettoyage 1" />
+            <img src="assets/img/apres1.jpg" alt="Après nettoyage 1" />
+            <figcaption>Nettoyage complet</figcaption>
+          </figure>
+
+          <figure class="gallery card">
+            <img src="assets/img/avant2.jpg" alt="Avant nettoyage 2" />
+            <img src="assets/img/apres2.jpg" alt="Après nettoyage 2" />
+            <figcaption>Intérieur + aspiration</figcaption>
+          </figure>
+
+          <figure class="gallery card">
+            <img src="assets/img/avant3.jpg" alt="Avant nettoyage 3" />
+            <img src="assets/img/apres3.jpg" alt="Après nettoyage 3" />
+            <figcaption>Pressing sièges</figcaption>
+          </figure>
+        </div>
+
+        <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="contact.html">Demander un devis</a>
+          <a class="btn btn-outline" href="tarifs.html">Voir les packs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-logo"> <strong>loca-auto76</strong></p>
+        <p class="muted">Lavage intérieur / extérieur • Pressing sièges • Options premium</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="galerie.html">Avant / Après</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </div>
+
+      <div>
+        <p><strong>Téléphone :</strong> <a href="tel:+33699488118">06 99 48 81 18</a></p>
+        <p><strong>Adresse :</strong> 15, Boulevard Jules Durand, 76600 Le Havre</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="muted">© <span id="year"></span> loca-auto76 — Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const btn = document.querySelector(".nav-toggle");
+    btn?.addEventListener("click", () => document.body.classList.toggle("nav-open"));
+  </script>
+</body>
+</html>
